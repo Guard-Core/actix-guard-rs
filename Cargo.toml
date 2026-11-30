@@ -53,7 +53,7 @@ redis = ["guard-core-rs/redis"]
 agent = ["dep:guard-agent-rs", "dep:tokio"]
 
 [dev-dependencies]
-actix-web = { version = "4", features = ["macros"] }
+actix-web = { version = "4", default-features = false, features = ["macros", "compress-brotli", "compress-gzip", "compress-zstd", "http2", "unicode", "compat", "ws"] }
 
 # One guard-core-rs for the whole graph: the registry copy guard-agent-rs
 # names resolves to the sibling checkout this crate already builds against,
